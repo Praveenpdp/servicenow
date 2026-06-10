@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>100</order>
+        <role display_value="manager_india" name="manager_india">23654287939d0f909841f8d32bba108c</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 09:55:31</sys_created_on>
+        <sys_id>af654287939d0f909841f8d32bba1092</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>23654287939d0f909841f8d32bba108c</sys_name>
+        <sys_package display_value="GoOn" source="6f654287939d0f909841f8d32bba104a">6f654287939d0f909841f8d32bba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GoOn">6f654287939d0f909841f8d32bba104a</sys_scope>
+        <sys_update_name>sys_embedded_help_role_af654287939d0f909841f8d32bba1092</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 09:55:31</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
